@@ -1,0 +1,25 @@
+# ---- Jupyter / Python ----
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# ---- Saved model weights / archives ----
+*.pt
+*.pth
+*.rar
+*.zip
+
+# ---- Office temporary / lock files ----
+~$*
+
+# ---- OS / editor files ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+
+# ---- NLTK data (downloaded at runtime) ----
+nltk_data/
